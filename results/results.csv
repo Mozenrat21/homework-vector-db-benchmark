@@ -1,0 +1,10 @@
+backend,run_name,hnsw_m,hnsw_ef_construction,hnsw_ef_search,index_time_sec,disk_mb,latency_p50_ms,latency_p95_ms,latency_p99_ms,recall_at_10,mrr_at_10,num_queries
+faiss_flat,faiss_flat,,,,0.96,219.7,17.295,26.635,36.47,0.9725,0.9147,1500
+faiss_hnsw,faiss_hnsw_m32_efc200_efs32,32,200,32,95.57,258.7,0.204,0.282,0.332,0.9725,0.9148,1500
+faiss_hnsw,faiss_hnsw_m32_efc200_efs64,32,200,64,97.14,258.7,0.386,0.552,0.62,0.9725,0.9148,1500
+faiss_hnsw,faiss_hnsw_m32_efc200_efs128,32,200,128,97.91,258.7,0.604,0.861,1.002,0.9725,0.9148,1500
+qdrant,qdrant_m32_efc200_efs64,32,200,64,237.91,532.4,13.015,31.315,32.134,0.9718,0.9141,1500
+chroma,chroma_m16_efc100_efs32,16,100,32,140.82,267.0,1.413,2.111,2.502,0.9672,0.911,1500
+pgvector,pgvector_m16_efc64_efs32,16,64,32,145.25,292.7,47.623,79.5,103.682,0.9658,0.9091,1500
+pgvector,pgvector_m16_efc64_efs64,16,64,64,143.85,292.7,82.747,136.927,175.406,0.9718,0.914,1500
+pgvector,pgvector_m16_efc64_efs128,16,64,128,157.02,292.7,151.599,257.328,327.977,0.9718,0.914,1500

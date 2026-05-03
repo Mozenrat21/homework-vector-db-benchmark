@@ -1,0 +1,12 @@
+numpy
+sentence-transformers
+torch
+datasets
+faiss-cpu
+qdrant-client
+chromadb
+psycopg[binary]
+pgvector
+psutil
+matplotlib
+pandas
